@@ -1,0 +1,106 @@
+.headnav ul{
+     list-style-type: none;
+     display: flex;
+     gap: 35px;
+     color: white;
+}
+.headnav{
+     margin-top: -30px;
+     margin-left: 450px;
+     
+}
+.nav ul{
+     list-style-type: none;
+     display: flex;
+     gap: 30px;
+     color: black;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 14px;
+     cursor: pointer;
+}
+.nav{
+     margin-top: -60px;
+     margin-left: 400px;
+     
+}
+.nav li:hover{
+     color: rgb(75, 180, 78);
+     border-bottom: 4px solid rgb(75, 180, 78);
+     height: 40px;
+}
+.img1::before{
+     content: "";
+     position: absolute;
+     inset: 0;
+     background: rgba(0, 0, 0, 0.5);
+     width: 370px;
+     height: 370px;
+     border-radius: 12px;
+}
+.sharedata::before{
+     content: "";
+     position: absolute;
+     inset: 0;
+     background: rgba(0, 0, 0, 0.5);
+     width: 770px;
+     height: 370px;
+     border-radius: 12px;
+}
+.globusiness::before{
+     content: "";
+     position: absolute;
+     inset: 0;
+     background: rgba(0, 0, 0, 0.5);
+     width: 370px;
+     height: 750px;
+     border-radius: 12px;
+}
+.last2::before{
+     content: "";
+     position: absolute;
+     inset: 0;
+     background: rgba(0, 0, 0, 0.5);
+     width: 370px;
+     height: 350px;
+     border-radius: 12px;
+}
+.news:hover{
+     box-shadow: 1px 2px 7px;
+}
+.boxshadow:hover{
+     box-shadow: 0px 5px 2px rgb(128,128,128, 0.5);
+}
+
+.our{
+     margin-left:100px;
+     margin-top: 150px;
+     font-family: Arial, Helvetica, sans-serif;
+     color: white;
+     cursor: pointer;
+}
+.our h1{
+     margin-left: 40px;
+     font-size: 22px;
+}
+.ourh1{
+     margin-left: 40px;
+     border-bottom: 2px solid rgb(75, 180, 78);
+     width: 50px;
+}
+.our ul{
+     list-style-type: none;
+     line-height: 30px;
+     margin-top: 50px;
+}
+.our li:hover{
+     color: rgb(75, 180, 78);
+}
+.footer{
+     height: 70px;
+     background-color:  rgb(33, 139, 29);
+     border: 1px solid rgb(33, 139, 29);
+     position: fixed;
+     bottom: 0;
+     z-index: 1000;
+     width: 100%;
+}
